@@ -11,7 +11,7 @@ A premium, modern finance management dashboard built with React and Tailwind CSS
 ### Installation
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/vedantghate18/Finance-dashboard
+    git clone <https://github.com/vedantghate18/Finance-dashboard>
     cd finance-dashboard
     ```
 2.  **Install dependencies**:
